@@ -50,4 +50,4 @@ Individual doctors can use the system to handle appointments and payments.
 
 Students can showcase this project in college submissions, resumes, or personal portfolios.
 
-👉 Live Demo: Prescripto – Doctor Appointment Booking System
+👉 Live Demo: https://prescripto.vercel.app/
